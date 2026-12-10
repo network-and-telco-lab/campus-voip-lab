@@ -1,0 +1,15 @@
+; Campus VoIP Lab — public template, no credentials.
+; Render a local deployment with scripts/render-config.py.
+
+[global]
+type=global
+user_agent=Campus-VoIP-Lab
+
+[transport-udp]
+type=transport
+protocol=udp
+bind=0.0.0.0:5060
+
+; Each endpoint has one endpoint, auth and AoR object.
+; The generated file contains distinct local secrets.
+

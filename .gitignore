@@ -1,0 +1,13 @@
+local/
+*.secret
+*.secrets
+*.pcap
+*.pcapng
+docs/images/*.png
+docs/images/*.jpg
+docs/audio/generated/
+__pycache__/
+.pytest_cache/
+.DS_Store
+artifacts/evidence-staging/
+
